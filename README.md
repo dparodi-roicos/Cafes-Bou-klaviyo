@@ -1,10 +1,11 @@
-# Cafés Bou — Informes de email marketing
+# Cafés Bou · Informe de email marketing
 
-Informe mensual de rendimiento de las campañas de Klaviyo, preparado por Roicos
-y compartido con el cliente.
+Informe mensual de las campañas de email de Klaviyo, preparado por Roicos.
 
-**Informe actual:** https://dparodi-roicos.github.io/Cafes-Bou/
+**Ver el informe:** https://dparodi-roicos.github.io/Cafes-Bou-klaviyo/ (protegido con contraseña)
 
-Se actualiza automáticamente el día 1 de cada mes. El histórico de meses
-anteriores queda archivado en [`reports/`](reports) y los datos agregados
-mes a mes en [`data/history.json`](data/history.json).
+El contenido está cifrado: sin la contraseña no se puede leer ni en la web ni en este repositorio.
+
+## Para quien lo mantiene
+
+`index.html` lo genera `build_klaviyo.py` (repositorio Roicos-Marketing/clientes, carpeta `cafes-bou/klaviyo`), que cifra el informe con `cifrar_k.js`. La contraseña está en un fichero local de quien mantiene el informe, nunca en este repositorio. Cada mes: `python build_klaviyo.py` y después commit y push aquí. Aquí solo se sube `index.html` cifrado y este README.
